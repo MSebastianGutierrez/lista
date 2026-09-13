@@ -135,6 +135,10 @@ https://eu1.servers10.com:8081/8258/tracks-v1a1/mono.m3u8
 https://183.bozztv.com/ssh101/ssh101/pratteltvperu/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Lider TV Pe
 https://chankillo.agenciastreaming.com/lidertv/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Argentina", Qosqo TV Pe
+https://stmv2.srvif.com/qtelevision/qtelevision/playlist.m3u8
+#EXTINF:-1  group-title="Argentina", Amazonia TV Pe
+https://servilive.com:3199/live/amazoniatvlive.m3u8
 
 #EXTINF:-1  group-title="Argentina", Delta TV Pe
 https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
