@@ -135,6 +135,9 @@ https://eu1.servers10.com:8081/8258/tracks-v1a1/mono.m3u8
 https://183.bozztv.com/ssh101/ssh101/pratteltvperu/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Lider TV Pe
 https://chankillo.agenciastreaming.com/lidertv/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Argentina", TV en linea cusco Pe
+https://srt.tvdatta.com/tvenlinea/video1_stream.m3u8
+https://srt.tvdatta.com/tvenlinea/audio2_stream.m3u8
 #EXTINF:-1  group-title="Argentina", Qosqo TV Pe
 https://stmv2.srvif.com/qtelevision/qtelevision/playlist.m3u8
 #EXTINF:-1  group-title="Argentina", Amazonia TV Pe
@@ -224,7 +227,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/codificador8/chunks.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/codificador7/chunks.m3u8
 
 #EXTINF:-1 group-title="Argentina", Constanza RD
-https://live20.bozztv.com/akamaissh101/ssh101/ctv8hd/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/chunks.m3u8
 #EXTINF:-1 group-title="Argentina", La descarga RD
 https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8
 #EXTINF:-1 group-title="Argentina", Cascara TV RD
