@@ -57,6 +57,10 @@ https://live20.bozztv.com/giatv/giatv-ojodigital/ojodigital/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Metro 12 
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8 
 
+#EXTINF:-1  group-title="Argentina", CEACOM Bol
+https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Argentina", FTV Bol
+https://master.tucableip.com/ftvhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="Argentina", F1 TV Bol
 https://tv2.bitstreaming.net:3235/multi_live/play_src.m3u8
 #EXTINF:-1  group-title="Argentina", FAP Bol
@@ -164,6 +168,13 @@ https://intelincloud01.com.ar/hls/cn3/index.m3u8
 #EXTINF:-1  group-title="Argentina", Caras TV Arg
 https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream2/chunks.m3u8?
 
+#EXTINF:-1  group-title="Argentina", EDN TV Hond
+https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/chunklist_w67130558.m3u8
+#EXTINF:-1  group-title="Argentina", Colome TV D
+https://ss2.tvrdomi.com:1936/colometv/colometv/chunklist_w995916623.m3u8
+
+#EXTINF:-1  group-title="Argentina", Telecanal 12 D
+https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="Argentina", Vision NDV D
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 
