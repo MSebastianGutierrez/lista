@@ -1,5 +1,5 @@
 #EXTINF:-1  group-title="Argentina", Chavo del 8 24/7 
-https://live20.bozztv.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1  group-title="Argentina", Pelicula 1
 https://sonicaargentina.com.ar/ARCHIVOS/pelicula1.mp4
@@ -26,8 +26,8 @@ https://p1.domain761.sbs/daznf1/tracks-v1a1/mono.m3u8?ip=186.122.1.182&token=31d
 #EXTINF:-1  group-title="Argentina", Fox sport
 https://bgvnzw5k.fubo18.com/foxsports/mono.m3u8?token=a2b8c3c501e950d418370775d9c902e1cd7cd7f7-c3-1787421094-1787403094
 
-#EXTINF:-1  group-title="Argentina", StarChannel Guate
-https://streamer.metronethn.com/StarChannel/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Argentina", Mas TV Guate
+https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1  group-title="Argentina", 360 RFTV CR
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 
@@ -105,8 +105,7 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitvSRT/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", CVN Pe
 https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
-#EXTINF:-1  group-title="Argentina", RikuTV Pe
-https://amixtv.com:8081/rikutv/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1  group-title="Argentina", TvBellaAsuncion Pe
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
 #EXTINF:-1  group-title="Argentina", Andes Pe
@@ -135,6 +134,10 @@ https://eu1.servers10.com:8081/8258/tracks-v1a1/mono.m3u8
 https://183.bozztv.com/ssh101/ssh101/pratteltvperu/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Lider TV Pe
 https://chankillo.agenciastreaming.com/lidertv/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Argentina", RN TV Pe
+https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
+#EXTINF:-1  group-title="Argentina", Genios TV Pe
+https://sc3.wasidata.com/Genios2_1902/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="Argentina", TV en linea cusco Pe
 https://srt.tvdatta.com/tvenlinea/video1_stream.m3u8
 https://srt.tvdatta.com/tvenlinea/audio2_stream.m3u8
@@ -156,8 +159,6 @@ https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Canal 8 CVS Par
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
 
-#EXTINF:-1  group-title="Argentina", FX latin Arg
-https://streamer.metronethn.com/FX/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="Argentina", Canal 3 pinamar Arg
 https://intelincloud01.com.ar/hls/cn3/index.m3u8
 #EXTINF:-1  group-title="Argentina", Caras TV Arg
@@ -196,8 +197,6 @@ https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/apaninestv2025/chunks.m3u8
 #EXTINF:-1 group-title="Argentina", Ciudad Magica TV
 https://183.giatvcdn.com/ssh101/ssh101/verycoolfgr/chunks.m3u8
-#EXTINF:-1 group-title="Argentina", Ciudad Magica TV2
-https://live20.bozztv.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
 
 #EXTINF:-1 group-title="Argentina", Sumaq TV
 https://live20.bozztv.com/akamaissh101/ssh101/makins/chunks.m3u8
