@@ -66,6 +66,8 @@ https://tv2.bitstreaming.net:3235/multi_live/play_src.m3u8
 #EXTINF:-1  group-title="Argentina", FAP Bol
 https://edge.enhdtv.com/faptv/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1  group-title="Argentina", Cartoonito TV Mx
+https://streaming.onnethn.com/CARTOONITO/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="Argentina", Five TV
 https://panel.host-live.com:19360/8118/8118.m3u8
 #EXTINF:-1  group-title="Argentina", Telecreativa
@@ -87,6 +89,9 @@ https://streamyes.alsolnet.com/canal34hd/live/chunklist_w329713436.m3u8
 
 #EXTINF:-1 tvg-id="CincoTV.ar" tvg-logo="https://i.imgur.com/logo.png" group-title="Argentina",Cinco TV
 https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
+
+#EXTINF:-1  group-title="Argentina", Charapa TV Pe
+https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/chunks.m3u8
 #EXTINF:-1  group-title="Argentina", Primavera 15 Pe
 https://mc.servidor.stream:19360/8244/8244.m3u8
 #EXTINF:-1  group-title="Argentina", Doblec Pe
@@ -257,7 +262,7 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 
 #EXTINF:-1  group-title="Argentina", Chinola D
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
+https://streamtv.wnetwork.app/chinolatv.m3u8
 #EXTINF:-1  group-title="Argentina", Telesiglo D
 https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8
 
@@ -318,7 +323,7 @@ https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
 https://streaming.telecablecentral.com.do/Vallevision/ValleHD/chunklist_w883774443.m3u8
 
 #EXTINF:-1 group-title="Argentina", ElMagoTV
-https://live20.bozztv.com/akamaissh101/ssh101/elmagotv2/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/chunks.m3u8
 
 #EXTINF:-1 group-title="Argentina", Live TV
 https://live20.bozztv.com/akamaissh101/ssh101/livess/chunks.m3u8
