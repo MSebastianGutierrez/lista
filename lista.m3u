@@ -248,6 +248,8 @@ https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8
 #EXTINF:-1 group-title="Argentina", Cascara TV RD
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/chunklist_w1992750624.m3u8
 
+#EXTINF:-1 group-title="Argentina", Maxivision TV G
+https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/main_stream.m3u8
 #EXTINF:-1 group-title="Argentina", Vision TV G
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 group-title="Argentina", Telecosta G
