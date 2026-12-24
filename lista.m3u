@@ -263,6 +263,9 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1  group-title="Argentina", Barbe G
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 
+#EXTINF:-1  group-title="Argentina", Chinique D
+https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/chunks.m3u8
+
 #EXTINF:-1  group-title="Argentina", Chinola D
 https://streamtv.wnetwork.app/chinolatv.m3u8
 #EXTINF:-1  group-title="Argentina", Telesiglo D
@@ -346,8 +349,7 @@ https://5e85d90130e77.streamlock.net/6028/6028/chunklist_w724732437.m3u8
 #EXTINF:-1  group-title="Argentina", Chilive G
 https://cdn.streamhispanatv.net:3295/live/canal100chilive.m3u8
 #EXTINF:-1  group-title="Argentina", Canal 3 Impresionante
-https://cloud2.streaminglivehd.com:19360/8036/8036.m3u8
-
+https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
 
 https://cdn-edge1.cef-technology.com/wow/wow_tv/chunks.m3u8?nimblesessionid=5409739
 #EXTINF:-1  group-title="Argentina", WOW cine TV
