@@ -189,10 +189,10 @@ https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
 https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1  group-title="Argentina", Telever RD
-https://soportedvb.click:3413/live/televerlive.m3u8
+https://cnn.hostlagarto.com/televida/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1  group-title="Argentina", A7 RD
-https://183.bozztv.com/ssh101/ssh101/a7tvjarabacoa/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/chunks.m3u8
 
 #EXTINF:-1  group-title="Argentina", Solucion RD
 https://ss2.tvrdomi.com:1936/soluciontv/soluciontv/chunklist_w1879432955.m3u8
@@ -226,8 +226,8 @@ https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w332129526.m3u8
 #EXTINF:-1  group-title="Argentina", SelvaTv P
 https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
 
-#EXTINF:-1 group-title="Argentina", Canal 10 CR
-https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+#EXTINF:-1 group-title="Argentina", Tenarenses CR
+https://edge.essastream.com/tenarensestvrd/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Argentina", Teleclasica
 https://live21.bozztv.com/akamaissh101/ssh101/teleclasik/chunks.m3u8
